@@ -1,0 +1,25 @@
+ Copyright [2020-]2022 Linked Data Benchmark Council
+
+   Licensed under the Apache License, Version 2.0 (the "License");
+   you may not use this file except in compliance with the License.
+   You may obtain a copy of the License at
+
+       http://www.apache.org/licenses/LICENSE-2.0
+
+   Unless required by applicable law or agreed to in writing, software
+   distributed under the License is distributed on an "AS IS" BASIS,
+   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   See the License for the specific language governing permissions and
+   limitations under the License.
+
+This directory contains an AvantGraph platform driver derived from the LDBC
+Graphalytics GraphBLAS reference platform driver
+(https://github.com/ldbc/ldbc_graphalytics_platforms_graphblas).
+It was adapted by Daan de Graaf for the paper 'Running Loops around Recursive SQL':
+- Replaced the GraphBLAS implementation with AvantGraph (graph loading and
+  algorithm implementations in bin/).
+- Made the paths to the AvantGraph binaries configurable, so that they can
+  run from the AvantGraph docker image.
+- Limited the thread count, moved temporary files to TMPDIR and changed the
+  build/run scripts.
+The modified files are distributed under the Apache License, Version 2.0.

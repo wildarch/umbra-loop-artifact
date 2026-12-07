@@ -1,0 +1,23 @@
+umbra-loop-artifact
+Artifact for the paper 'Running Loops around Recursive SQL'.
+
+Copyright 2026 Daan de Graaf
+
+Licensed under the Apache License, Version 2.0 (see LICENSE.txt).
+
+This repository includes code derived from LDBC Graphalytics platform drivers,
+copyright Linked Data Benchmark Council, each part under the Apache License,
+Version 2.0 with its own LICENSE.txt and NOTICE.txt:
+
+- graphalytics/umbra   modified LDBC Graphalytics Umbra platform driver
+- graphalytics/duckdb  DuckDB driver derived from the LDBC Umbra platform driver
+- graphalytics/ag      AvantGraph driver derived from the LDBC GraphBLAS
+                       reference platform driver
+
+See the NOTICE.txt in each directory for the copyright notice and a
+description of the changes.
+
+The Datalog programs datalog/perf/{batik,cspa,cvc5,galen}.dl are taken from the
+FlowLog VLDB 2026 artifact (https://github.com/flowlog-rs/vldb26-artifact),
+licensed under the Apache License, Version 2.0. The SQL versions datalog/perf/{batik,cspa,cvc5,galen}.sql are
+translations of these programs.

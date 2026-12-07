@@ -1,0 +1,24 @@
+ Copyright [2020-]2025 Linked Data Benchmark Council
+
+   Licensed under the Apache License, Version 2.0 (the "License");
+   you may not use this file except in compliance with the License.
+   You may obtain a copy of the License at
+
+       http://www.apache.org/licenses/LICENSE-2.0
+
+   Unless required by applicable law or agreed to in writing, software
+   distributed under the License is distributed on an "AS IS" BASIS,
+   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   See the License for the specific language governing permissions and
+   limitations under the License.
+
+This directory contains a modified copy of the LDBC Graphalytics Umbra
+platform driver (https://github.com/ldbc/ldbc_graphalytics_platforms_umbra).
+It was modified by Daan de Graaf for the paper 'Running Loops around Recursive SQL':
+- Added the `loop` (WITH LOOP) and `using-key` (WITH RECURSIVE ... USING KEY)
+  iteration strategies, selected with platform.umbra.iteration-strategy.
+- Made the server port configurable (platform.umbra.server-port) and connect
+  using the simple query protocol.
+- Changed algorithm implementations (e.g. BFS, WCC) and build/run scripts
+  (thread limits, TMPDIR handling, init_all.sh support).
+The modified files are distributed under the Apache License, Version 2.0.
